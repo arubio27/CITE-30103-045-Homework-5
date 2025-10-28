@@ -42,5 +42,16 @@ int main() {
 	printf("#4:\n");
 	printf("Regular user: %d\n", (isLoggedIn && !isAdmin) ? 1 : 0);
 	printf("Has access: %d\n", (isLoggedIn || isAdmin) ? 1 : 0);
-	printf("Not logged in: %d\n", (!isLoggedIn) ? 1 : 0);
+	printf("Not logged in: %d\n\n", (!isLoggedIn) ? 1 : 0);
+
+	a = 1;
+	b = 0;
+	int c = 1;
+
+	printf("#5:\n");
+	printf("a. %d\n", a && b || c);
+	printf("b. %d\n", (a && b) || c);
+	printf("c. %d\n", a || b && c);
+	printf("d. %d\n", (a || b) && c);
+	printf("e. %d\n", !a && b);
 }
