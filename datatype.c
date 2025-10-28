@@ -36,5 +36,12 @@ int main() {
 	printf("The size of float is: %zu bytes\n", sizeof(float));
 	printf("The size of double is: %zu bytes\n", sizeof(double));
 	printf("The size of char is: %zu bytes\n", sizeof(char));
+
+	int num = 1, den = 2;
+	float div = (float) num / den;
+	float percent = div * 100;
+	printf("\nInteger %d divided by %d equals: %.3f\n", num, den, div);
+	printf("The percentage would be: %.2f%%\n", percent);
+
 	return 0;
 }
