@@ -13,7 +13,7 @@ int main() {
 	
 	char a = 'a', b = 'b', c = 'c', x = 'x', y = 'y', z = 'z', A = 'A', B = 'B', C = 'C', X = 'X', Y = 'Y', Z = 'Z';
 	
-	printf("Characters initialized with letters: %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c\n", a, b, c, x, y, z, A, B, C, X, Y, Z);
+	printf("\nCharacters initialized with letters: %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c\n", a, b, c, x, y, z, A, B, C, X, Y, Z);
 
 	char aA = 97, bA = 98, cA = 99, xA = 120, yA = 121, zA = 122, AA = 65, BA = 66, CA = 67, XA = 88, YA = 89, ZA = 90;
 
@@ -22,14 +22,19 @@ int main() {
 	float scientificF = 0.27e3;
 	double scientificD = 27e-6;
 
-	printf("Float scientific number: %.2f\n", scientificF);
+	printf("\nFloat scientific number: %.2f\n", scientificF);
 	printf("Double scientific number: %lf\n", scientificD);
 
 	float precision = 2.727272;
 	
-	printf("Decimal precision of 1: %.1f\n", precision);
+	printf("\nDecimal precision of 1: %.1f\n", precision);
 	printf("Decimal precision of 2: %.2f\n", precision);
 	printf("Decimal precision of 4: %.4f\n", precision);
 	printf("Decimal precision of 6: %.6f\n", precision);
+
+	printf("\nThe size of int is: %zu bytes\n", sizeof(int));
+	printf("The size of float is: %zu bytes\n", sizeof(float));
+	printf("The size of double is: %zu bytes\n", sizeof(double));
+	printf("The size of char is: %zu bytes\n", sizeof(char));
 	return 0;
 }
