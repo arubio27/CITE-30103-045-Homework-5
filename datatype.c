@@ -18,5 +18,12 @@ int main() {
 	char aA = 97, bA = 98, cA = 99, xA = 120, yA = 121, zA = 122, AA = 65, BA = 66, CA = 67, XA = 88, YA = 89, ZA = 90;
 
 	printf("Characters initialized with ASCII values: %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c\n", aA, bA, cA, xA, yA, zA, AA, BA, CA, XA, YA, ZA);
+
+	float scientificF = 0.27e3;
+	double scientificD = 27e-6;
+
+	printf("Float scientific number: %.2f\n", scientificF);
+	printf("Double scientific number: %lf\n", scientificD);
+
 	return 0;
 }
