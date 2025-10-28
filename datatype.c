@@ -25,5 +25,11 @@ int main() {
 	printf("Float scientific number: %.2f\n", scientificF);
 	printf("Double scientific number: %lf\n", scientificD);
 
+	float precision = 2.727272;
+	
+	printf("Decimal precision of 1: %.1f\n", precision);
+	printf("Decimal precision of 2: %.2f\n", precision);
+	printf("Decimal precision of 4: %.4f\n", precision);
+	printf("Decimal precision of 6: %.6f\n", precision);
 	return 0;
 }
