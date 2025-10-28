@@ -10,6 +10,13 @@ int main() {
 	printf("Float: %.2f\n", myFloat);
 	printf("Double: %.4lf\n", myDouble);
 	printf("Char: %c\n", myChar);
+	
+	char a = 'a', b = 'b', c = 'c', x = 'x', y = 'y', z = 'z', A = 'A', B = 'B', C = 'C', X = 'X', Y = 'Y', Z = 'Z';
+	
+	printf("Characters initialized with letters: %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c\n", a, b, c, x, y, z, A, B, C, X, Y, Z);
 
+	char aA = 97, bA = 98, cA = 99, xA = 120, yA = 121, zA = 122, AA = 65, BA = 66, CA = 67, XA = 88, YA = 89, ZA = 90;
+
+	printf("Characters initialized with ASCII values: %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c, %c\n", aA, bA, cA, xA, yA, zA, AA, BA, CA, XA, YA, ZA);
 	return 0;
 }
