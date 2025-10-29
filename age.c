@@ -15,4 +15,5 @@ int main() {
 	} else {
 		printf("You're a senior citizen.\n");
 	}
+	return 0;
 }
